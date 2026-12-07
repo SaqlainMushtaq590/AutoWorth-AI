@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.git/
+.vercel/
+.ipynb_checkpoints/
+.pytest_cache/
+*.zip
+*.tmp
+Lab06.ipynb
+test_model.py
+requirements-dev.txt
+setup_windows.bat
+run_app.bat
