@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AutoWorth-AI | Know the worth of your drive</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" type="image/svg+xml" href="/static/assets/favicon.svg">
+    <script src="/static/app.js" defer></script>
+</head>
+
+<body>
+    <header class="nav"><a class="brand" href="#home">AUTO<span>WORTH</span></a>
+        <nav><a href="#valuation">Valuation</a><a href="#compare">Compare</a><a href="#insights">Insights</a><a
+                href="#history">History</a></nav><button id="theme" type="button" class="outline"
+            aria-label="Toggle color theme">Light mode</button>
+    </header>
+    <main id="home">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">THE ART OF AUTOMOTIVE VALUE</p>
+                <h1>Know its worth.<br><em>Drive with clarity.</em></h1>
+                <p>Find an estimate for your car in seconds. Select your vehicle, adjust its details, and discover what
+                    makes up its value.</p><a class="primary" href="#valuation">Discover your value <span>↗</span></a>
+                <p class="note">Historical listing estimates · not today's market prices</p>
+            </div>
+            <div class="showroom" id="showroom"><img id="hero-photo" alt="" hidden>
+                <div id="hero-fallback" class="photo-fallback">AUTO / VALUE<br><small>Vehicle illustration unavailable</small></div>
+                <div class="hero-caption"><span id="hero-name">Honda Civic</span>
+                    <div id="dots" aria-label="Select hero vehicle"></div><button id="pause" class="outline"
+                        type="button">Pause</button>
+                </div>
+            </div>
+        </section>
+        <section id="valuation">
+            <div class="section-head">
+                <p class="eyebrow">01 / VEHICLE VALUATION</p>
+                <h2>Your car, your estimate.</h2>
+            </div>
+            <div class="pair">
+                <article class="panel">
+                    <h3>Vehicle details</h3>
+                    <div id="primary-controls"></div>
+                    <div class="photo"><img id="main-photo" alt="" hidden>
+                        <div id="main-fallback" class="photo-fallback">Local vehicle illustration unavailable</div>
+                    </div>
+                </article>
+                <article class="panel result" aria-live="polite">
+                    <p class="eyebrow">ESTIMATED HISTORICAL VALUE</p>
+                    <div id="amount" class="amount">—</div>
+                    <p id="lakh" class="muted"></p>
+                    <p id="error" class="muted"></p>
+                    <p id="status" role="status"></p><button id="save" class="primary" disabled>Save valuation</button>
+                    <details open>
+                        <summary>What influences this price?</summary>
+                        <div id="breakdown" class="bars"></div>
+                        <p class="note">Effects are relative to the model's mathematical baseline; not individual repair
+                            costs or causal effects.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+        <section id="compare">
+            <div class="section-head">
+                <p class="eyebrow">02 / COMPARE</p>
+                <h2>Two cars. One perspective.</h2>
+            </div>
+            <div class="pair">
+                <article class="panel">
+                    <h3>Car A</h3>
+                    <div id="a-controls"></div>
+                    <div id="a-result" class="comparison-value">—</div>
+                </article>
+                <article class="panel">
+                    <h3>Car B</h3>
+                    <div id="b-controls"></div>
+                    <div id="b-result" class="comparison-value">—</div>
+                </article>
+            </div>
+            <article class="panel compare-result"><button id="compare-button" class="primary">Compare cars</button>
+                <p id="difference" role="status">Select both vehicles to compare.</p>
+                <div id="compare-bars" class="bars"></div>
+            </article>
+        </section>
+        <section id="insights">
+            <div class="section-head">
+                <p class="eyebrow">03 / INSIGHTS</p>
+                <h2>Understand the estimate.</h2>
+            </div>
+            <article class="panel">
+                <h3>How mileage changes the estimate</h3>
+                <p class="muted">For your selected model, year and fuel. Explore estimates at different mileage levels.</p><button
+                    id="trend-button" class="outline">Explore mileage impact</button>
+                <div id="trend" class="bars" aria-live="polite"></div>
+                <details>
+                    <summary>Technical model performance</summary>
+                    <div id="metrics" class="metrics"></div>
+                    <p class="note">Historical held-out test results, not a guarantee of future prices.</p>
+                </details>
+            </article>
+        </section>
+        <section id="history">
+            <div class="section-head">
+                <p class="eyebrow">04 / YOUR GARAGE</p>
+                <h2>Saved valuations.</h2>
+            </div>
+            <article class="panel">
+                <p class="muted">Stored only in this browser. No account or shared server history.</p>
+                <div id="history-list"></div>
+                <div class="actions"><button id="export" class="outline">Export CSV</button><button id="clear"
+                        class="outline">Clear history</button></div>
+            </article>
+        </section>
+        <footer>
+            <div>
+                <p class="eyebrow">AUTOWORTH-AI</p>
+                <strong>Developed by Saqlain Mushtaq</strong>
+                <p class="muted">Machine learning · Software engineering</p>
+            </div>
+            <div>
+                <a href="https://github.com/SaqlainMushtaq590" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                <a href="https://www.linkedin.com/in/saqlain-mushtaq-844312380/" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a>
+                <p class="note">Vehicle images are AI-generated illustrations; exact model years and trims may differ.</p>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>
