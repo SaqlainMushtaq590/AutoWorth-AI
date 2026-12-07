@@ -115,9 +115,9 @@ AutoWorth-AI/
 ├── main.py                         # FastAPI server and endpoints
 ├── model_core.py                   # Shared preprocessing and feature schema
 ├── train_model.py                  # Training and Joblib export
-├── car_price_model.joblib           # Serialized model bundle
-├── pakistan_used_cars_clean.csv      # Historical training dataset
-├── Lab06.ipynb                      # Original ML lab notebook
+├── car_price_model.joblib          # Serialized model bundle
+├── pakistan_used_cars_clean.csv    # Historical training dataset
+├── Lab06.ipynb                     # Original ML lab notebook
 ├── test_model.py                   # Automated backend tests
 ├── requirements.txt                # Runtime and build dependencies
 ├── requirements-dev.txt            # Local testing dependencies
@@ -139,6 +139,7 @@ AutoWorth-AI/
         ├── corolla.jpg
         ├── cultus.jpg
         └── mehran.jpg
+        └── favicon.svg
 ```
 
 Vehicle visuals are AI-generated promotional illustrations stored locally, not verified photographs of a particular manufacturing year or trim. The application does not need to download images at runtime. Keep the six JPEG assets in the paths shown above.
