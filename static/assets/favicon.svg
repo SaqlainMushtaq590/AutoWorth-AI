@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2A8"/>
+      <stop offset="35%" stop-color="#F6D65D"/>
+      <stop offset="70%" stop-color="#D4A62A"/>
+      <stop offset="100%" stop-color="#B88312"/>
+    </linearGradient>
+
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5C35A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8C6717" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="6" y="6" width="244" height="244" rx="28" fill="#06080D" stroke="url(#gold)" stroke-width="5"/>
+
+  <!-- Chart bars -->
+  <rect x="72" y="106" width="22" height="58" rx="5" fill="url(#goldSoft)" opacity="0.9"/>
+  <rect x="107" y="92" width="22" height="72" rx="5" fill="url(#goldSoft)" opacity="0.9"/>
+  <rect x="142" y="78" width="22" height="86" rx="5" fill="url(#goldSoft)" opacity="0.9"/>
+  <rect x="177" y="60" width="22" height="104" rx="5" fill="url(#goldSoft)" opacity="0.9"/>
+
+  <!-- Growth line -->
+  <path d="M52 126 L92 94 L126 98 L163 67 L198 82 L225 53"
+        fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <!-- Nodes -->
+  <circle cx="92" cy="94" r="7" fill="url(#gold)"/>
+  <circle cx="163" cy="67" r="7" fill="url(#gold)"/>
+
+  <!-- Arrow head -->
+  <path d="M219 47 L235 49 L229 65 Z" fill="url(#gold)"/>
+
+  <!-- Small AI node symbol -->
+  <g transform="translate(188 118)" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="0" y1="18" x2="16" y2="18"/>
+    <line x1="16" y1="18" x2="24" y2="6"/>
+    <line x1="16" y1="18" x2="29" y2="18"/>
+    <line x1="16" y1="18" x2="24" y2="31"/>
+    <circle cx="0" cy="18" r="4.5" fill="#06080D"/>
+    <circle cx="24" cy="6" r="4.5" fill="#06080D"/>
+    <circle cx="29" cy="18" r="4.5" fill="#06080D"/>
+    <circle cx="24" cy="31" r="4.5" fill="#06080D"/>
+    <circle cx="16" cy="18" r="5.5" fill="url(#gold)"/>
+  </g>
+
+  <!-- Car -->
+  <g transform="translate(38 134)">
+    <!-- Roof / windshield -->
+    <path d="M35 48
+             C52 22, 70 8, 90 8
+             L128 8
+             C148 8, 166 22, 183 48"
+          fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Side mirrors -->
+    <path d="M26 44 L15 35" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M192 44 L203 35" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Body outline -->
+    <path d="M18 94
+             L18 63
+             C18 50, 28 42, 43 42
+             L175 42
+             C190 42, 200 50, 200 63
+             L200 94
+             C200 101, 196 106, 189 106
+             L29 106
+             C22 106, 18 101, 18 94 Z"
+          fill="none" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- Hood line -->
+    <path d="M48 62 L170 62" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Headlights -->
+    <path d="M30 72 C42 63, 54 62, 69 67 C62 75, 48 79, 34 78 Z" fill="url(#gold)"/>
+    <path d="M188 72 C176 63, 164 62, 149 67 C156 75, 170 79, 184 78 Z" fill="url(#gold)"/>
+
+    <!-- Grille -->
+    <path d="M79 95
+             C88 80, 95 76, 109 76
+             C123 76, 130 80, 139 95
+             Z"
+          fill="none" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Bottom line -->
+    <path d="M34 106 L188 106" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
